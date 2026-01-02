@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-cohere
+cohere
+tavily-python
+requests
+serpapi
+python-dotenv
+numpy
+flask
+flask-cors
